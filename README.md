@@ -14,8 +14,7 @@ Inspired by [@guyzyl/awesome-macos-apps](https://github.com/guyzyl/awesome-macos
 - [The Unarchiver](https://theunarchiver.com/) - Unarchives all formats
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) - Control external monitor brightness
 - [Hidden Bar](https://github.com/dwarvesf/hidden) - Hide menu bar items
-
-
+- [MacAwake](https://macawake.cc/) - Menu bar utility that keeps the Mac awake while the display sleeps and, with Pro, while the lid is closed, so long local AI coding runs do not stall
 ## Media
 
 - [Handbrake](https://handbrake.fr/) - Video transcoder
