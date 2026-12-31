@@ -22,6 +22,7 @@ Inspired by [@guyzyl/awesome-macos-apps](https://github.com/guyzyl/awesome-macos
 - [Spotify](https://www.spotify.com/) - Spotify...
 - [SpotMenu](https://kmikiy.github.io/SpotMenu/) - Spotify mini-player for the menu bar
 - [VLC](https://www.videolan.org/) - Plays any video
+- [Aloud](https://aloudapp.app) - Native Mac app that reads selected text, PDFs, screenshots and web articles aloud, with a sentence highlight.
 
 ## Design
 
